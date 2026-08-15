@@ -12,7 +12,7 @@ def get_model():
     return load_model("models/fraud_model.pkl")
 
 st.title("🔍 Fraud Detection System")
-st.markdown("**MLOps Course — Suresh D R | AI Product Developer**")
+st.markdown("**MLOps Course — Debrupa Behera| AI & ML**")
 st.markdown("---")
 
 st.subheader("📋 Transaction Details")
@@ -91,4 +91,4 @@ if st.button("🔍 Predict — Is This Fraud?", use_container_width=True, type="
         st.error("⚠️ Model not found! Run: python src/train.py")
 
 st.markdown("---")
-st.markdown("*MLOps Syllabus — Deploy and Retrain ML Models on AWS | Suresh D R*")
+st.markdown("*MLOps Syllabus — Deploy and Retrain ML Models on AWS | Debrupa Behera*")
